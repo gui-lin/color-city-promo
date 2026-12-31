@@ -1,0 +1,28 @@
+# Generated workspaces, local media and renders
+node_modules/
+build/
+exports/
+checks/
+media/
+*.part
+*.log
+*.mp4
+*.m4a
+*.mov
+*.wav
+*.mp3
+*.aac
+*.zip
+*.tar.gz
+
+# Local development
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.beats-env/
+.env
+.env.*
+.vscode/
+.idea/

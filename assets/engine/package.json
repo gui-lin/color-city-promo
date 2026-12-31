@@ -1,0 +1,15 @@
+{
+  "name": "color-city-stage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "proof": "node render.mjs proof marks 768 4 jpg",
+    "full": "node render.mjs master all 1920 32 png"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "three": "0.188.0"
+  }
+}

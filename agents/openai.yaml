@@ -1,0 +1,4 @@
+interface:
+  display_name: "彩色城市宣传图"
+  short_description: "用三维镜头穿越城市，让麒麟或金光带路，踩着音乐逐点炸开彩墨"
+  default_prompt: "用 $color-city-promo 按我提供的城市素材制作一条宣传短片。让本地元素引路，四个落点跟着音乐炸开彩墨，再由建筑和灯火接力。"
